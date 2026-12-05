@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elasticsearch"
+  short_description: "Elasticsearch including indexing, mappings, query DSL…"
+  default_prompt: "Use $elasticsearch to help with my current task: Provides comprehensive guidance for Elasticsearch including indexing, mappings, query DSL, aggregations, analyzers, cluster management, and ELK Stack integration."

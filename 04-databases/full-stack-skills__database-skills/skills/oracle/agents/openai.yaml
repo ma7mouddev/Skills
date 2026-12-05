@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oracle"
+  short_description: "Oracle database including SQL, PL/SQL, functions, performance…"
+  default_prompt: "Use $oracle to help with my current task: Provides comprehensive guidance for Oracle database including SQL, PL/SQL, functions, performance tuning (AWR/ASH), backup (RMAN), Data Guard, and RAC."

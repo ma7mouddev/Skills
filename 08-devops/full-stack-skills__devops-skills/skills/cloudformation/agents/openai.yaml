@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cloudformation"
+  short_description: "AWS CloudFormation including templates, stacks, parameters…"
+  default_prompt: "Use $cloudformation to help with my current task: Provides comprehensive guidance for AWS CloudFormation including templates, stacks, parameters, and infrastructure automation."

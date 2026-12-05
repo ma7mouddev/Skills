@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gitlab CI"
+  short_description: "GitLab CI/CD including pipeline configuration, runners…"
+  default_prompt: "Use $gitlab-ci to help with my current task: Provides comprehensive guidance for GitLab CI/CD including pipeline configuration, runners, artifacts, and automation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redis"
+  short_description: "Redis including data structures…"
+  default_prompt: "Use $redis to help with my current task: Provides comprehensive guidance for Redis including data structures (string/hash/list/set/zset/geo/hyperloglog/bitmap/stream), common commands with examples, caching patterns…"

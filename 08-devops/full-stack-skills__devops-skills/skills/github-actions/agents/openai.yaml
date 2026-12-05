@@ -1,0 +1,4 @@
+interface:
+  display_name: "Github Actions"
+  short_description: "GitHub Actions including workflow creation, actions, secrets…"
+  default_prompt: "Use $github-actions to help with my current task: Provides comprehensive guidance for GitHub Actions including workflow creation, actions, secrets, and automation."
