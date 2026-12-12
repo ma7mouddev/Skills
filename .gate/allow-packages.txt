@@ -1,0 +1,1 @@
+# one package name per line (lowercase). Only after you reviewed it manually.
